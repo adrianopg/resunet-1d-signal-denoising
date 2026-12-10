@@ -18,6 +18,10 @@ It is based on convolutional units of convolution + batch normalization + ReLu a
 - 100 epochs done in 25' in Google Colab with Tesla T4.
 
 # Results
+- +34 dB global SNR
+- +29 dB peaks SNR
+- 99.4 % RMSE reduction
+
 Prediction on a test example:
 ![Alt text](test_prediction_example.png)
 
