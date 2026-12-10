@@ -3,8 +3,8 @@ PyTorch implementation of a Residual U-Net for 1D signal denoising, applied to R
 
 # Overview
 Noise reduction and low frequency baseline removal applied to 1D signal data.\
-Example of training data with clean truth:\
-![Alt text](data_1example.png)
+Examples of training data with clean truth:\
+![Alt text](data_2example.png)
 
 
 # Model architecture
